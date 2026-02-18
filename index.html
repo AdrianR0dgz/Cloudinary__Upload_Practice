@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Cloudinary Upload Practice</title>
+</head>
+
+<body>
+    <div class="card">
+        <h2>Sube tu Imagen de Perfil</h2>
+
+        <input type="file" id="inputArchivo" accept="image/*">
+        <br><br>
+
+        <div id="contenedorVistaPrevia" class="hidden preview-box">
+            <p><em>Previsualización local:</em></p>
+            <img id="imagenVistaPrevia" alt="Previsualización de la imagen seleccionada">
+        </div>
+        <br>
+
+        <button id="botonSubir" disabled>Subir Imagen</button>
+        <span id="indicadorCargando" class="hidden">Subiendo a Cloudinary...</span>
+
+        <div id="mensajeError" class="error"></div>
+
+        <div id="contenedorResultado" class="hidden preview-box">
+            <p><strong>Se subió la imagen. URL:</strong></p>
+            <div id="textoUrl"
+                style="font-size: 12px; color: #3b82f6; word-break: break-all; background-color: #e5e7eb; padding: 8px; border-radius: 6px; margin-bottom: 10px;">
+            </div>
+
+            <img id="imagenResultado" alt="Imagen final desde Cloudinary">
+            <p><small><a id="enlaceResultado" href="#" target="_blank">Ver imagen original</a></small></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
